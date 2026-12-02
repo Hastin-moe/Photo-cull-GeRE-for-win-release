@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.venv/
+.venv-build/
+build/
+dist/
+*.zip
+*.exe
+*.msi
+__pycache__/
+*.pyc
+bench-results/

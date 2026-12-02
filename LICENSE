@@ -1,0 +1,18 @@
+Copyright (c) 2026 Hastin-moe. All rights reserved.
+
+This software and its source code are proprietary. You may not copy, modify,
+distribute, sublicense, or sell any part of it without the copyright holder's
+prior written permission. Distribution builds that require activation may only
+be used with a valid license or passcode issued by the copyright holder.
+
+Versions up to and including 1.9-beta were previously published under the MIT
+License; copies of those versions obtained under that license remain governed
+by the MIT License.
+
+Third-party components retain their respective licenses (see requirements-win.txt
+and third-party notices in the source repository).
+
+Film Lab (photo-cull-film / PhotoCullFilm) is a separate, independent
+program licensed under the GNU General Public License v3.0 or later (GPLv3)
+and is not part of this software. When distributed alongside PhotocullGeRE in
+a release archive, it is provided strictly as Mere Aggregation under GPLv3.
